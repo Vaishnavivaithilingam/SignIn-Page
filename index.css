@@ -1,0 +1,82 @@
+*{
+    padding: o;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container1,.container2{
+    border: 1px solid white;
+    width: 350px;
+    height: 450px;
+    margin-top: 100px;
+}
+.container1{
+    margin-left: 281px;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-color: whitesmoke;
+    padding-left: 50px;
+    padding-top: 80px;
+}
+.container2{
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    margin-left: 630px;
+    padding-left: 50px;
+    padding-top: 150px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color: #ff5f6d;
+}
+.head{
+    padding-left: 80px;
+    line-height: 60px;
+}
+.box{
+    width: 280px;
+    height: 60px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-right: 50px;
+    border: 1px solid white;
+    font-size: 16px;
+}
+.para1{
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.signinbtn{
+    width: 150px;
+    height: 50px;
+    border-radius: 25px;
+    background-color: #ff4b2b;
+    color: white;
+    border: 1px solid white;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+.hello{
+    padding-left: 30px;
+    color: white;
+}
+.para2{
+padding-left: 12px; 
+padding-top: 25px;
+font-size: 18px;
+color: white;
+}
+.signupbtn{
+    width: 150px;
+    height: 50px;
+    border-radius: 25px;
+    color: whitesmoke;
+    border: 1px solid white;
+    margin-top: 25px;
+    margin-left: 40px;
+    background-color:#ff5f6d ;
+}
+span{
+    padding-left: 30px;
+}
+
